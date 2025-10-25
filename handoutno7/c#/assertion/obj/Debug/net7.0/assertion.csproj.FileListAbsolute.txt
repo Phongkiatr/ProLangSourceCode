@@ -1,0 +1,15 @@
+C:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\1-2566\sourecode\handoutno7\c#\assertion\bin\Debug\net7.0\assertion.exe
+C:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\1-2566\sourecode\handoutno7\c#\assertion\bin\Debug\net7.0\assertion.deps.json
+C:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\1-2566\sourecode\handoutno7\c#\assertion\bin\Debug\net7.0\assertion.runtimeconfig.json
+C:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\1-2566\sourecode\handoutno7\c#\assertion\bin\Debug\net7.0\assertion.dll
+C:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\1-2566\sourecode\handoutno7\c#\assertion\bin\Debug\net7.0\assertion.pdb
+C:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\1-2566\sourecode\handoutno7\c#\assertion\obj\Debug\net7.0\assertion.csproj.AssemblyReference.cache
+C:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\1-2566\sourecode\handoutno7\c#\assertion\obj\Debug\net7.0\assertion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\1-2566\sourecode\handoutno7\c#\assertion\obj\Debug\net7.0\assertion.AssemblyInfoInputs.cache
+C:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\1-2566\sourecode\handoutno7\c#\assertion\obj\Debug\net7.0\assertion.AssemblyInfo.cs
+C:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\1-2566\sourecode\handoutno7\c#\assertion\obj\Debug\net7.0\assertion.csproj.CoreCompileInputs.cache
+C:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\1-2566\sourecode\handoutno7\c#\assertion\obj\Debug\net7.0\assertion.dll
+C:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\1-2566\sourecode\handoutno7\c#\assertion\obj\Debug\net7.0\refint\assertion.dll
+C:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\1-2566\sourecode\handoutno7\c#\assertion\obj\Debug\net7.0\assertion.pdb
+C:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\1-2566\sourecode\handoutno7\c#\assertion\obj\Debug\net7.0\assertion.genruntimeconfig.cache
+C:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\1-2566\sourecode\handoutno7\c#\assertion\obj\Debug\net7.0\ref\assertion.dll

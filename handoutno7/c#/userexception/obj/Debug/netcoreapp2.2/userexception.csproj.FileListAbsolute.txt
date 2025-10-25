@@ -1,0 +1,11 @@
+C:\prolang\handoutno5\c#\userexception\bin\Debug\netcoreapp2.2\userexception.deps.json
+C:\prolang\handoutno5\c#\userexception\bin\Debug\netcoreapp2.2\userexception.runtimeconfig.json
+C:\prolang\handoutno5\c#\userexception\bin\Debug\netcoreapp2.2\userexception.runtimeconfig.dev.json
+C:\prolang\handoutno5\c#\userexception\bin\Debug\netcoreapp2.2\userexception.dll
+C:\prolang\handoutno5\c#\userexception\bin\Debug\netcoreapp2.2\userexception.pdb
+C:\prolang\handoutno5\c#\userexception\obj\Debug\netcoreapp2.2\userexception.csprojAssemblyReference.cache
+C:\prolang\handoutno5\c#\userexception\obj\Debug\netcoreapp2.2\userexception.csproj.CoreCompileInputs.cache
+C:\prolang\handoutno5\c#\userexception\obj\Debug\netcoreapp2.2\userexception.AssemblyInfoInputs.cache
+C:\prolang\handoutno5\c#\userexception\obj\Debug\netcoreapp2.2\userexception.AssemblyInfo.cs
+C:\prolang\handoutno5\c#\userexception\obj\Debug\netcoreapp2.2\userexception.dll
+C:\prolang\handoutno5\c#\userexception\obj\Debug\netcoreapp2.2\userexception.pdb

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "+UYa+fqHE0emWdZDp+ACNK6Mjsc2Bk1qLmvjRvRJ3iIQRCyzNM/i8ZPPsU0P3c5KaSmwDvrBxUkUXFO4dVlxKg==",
+  "success": true,
+  "projectFilePath": "d:\\prolang\\handoutno4\\C#\\namedparameter\\namedparameter.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sarun\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\3.1.10\\microsoft.aspnetcore.app.ref.3.1.10.nupkg.sha512",
+    "C:\\Users\\sarun\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

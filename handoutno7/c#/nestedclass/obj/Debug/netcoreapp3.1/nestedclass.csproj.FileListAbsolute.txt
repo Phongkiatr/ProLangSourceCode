@@ -1,0 +1,5 @@
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\1-2566\sourecode\handoutno7\c#\nestedclass\obj\Debug\netcoreapp3.1\nestedclass.csproj.AssemblyReference.cache
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\1-2566\sourecode\handoutno7\c#\nestedclass\obj\Debug\netcoreapp3.1\nestedclass.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\1-2566\sourecode\handoutno7\c#\nestedclass\obj\Debug\netcoreapp3.1\nestedclass.AssemblyInfoInputs.cache
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\1-2566\sourecode\handoutno7\c#\nestedclass\obj\Debug\netcoreapp3.1\nestedclass.AssemblyInfo.cs
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\1-2566\sourecode\handoutno7\c#\nestedclass\obj\Debug\netcoreapp3.1\nestedclass.csproj.CoreCompileInputs.cache

@@ -1,0 +1,11 @@
+C:\prolang\handoutno4\C#\arrayparameter\bin\Debug\netcoreapp2.2\arrayparameter.deps.json
+C:\prolang\handoutno4\C#\arrayparameter\bin\Debug\netcoreapp2.2\arrayparameter.runtimeconfig.json
+C:\prolang\handoutno4\C#\arrayparameter\bin\Debug\netcoreapp2.2\arrayparameter.runtimeconfig.dev.json
+C:\prolang\handoutno4\C#\arrayparameter\bin\Debug\netcoreapp2.2\arrayparameter.dll
+C:\prolang\handoutno4\C#\arrayparameter\bin\Debug\netcoreapp2.2\arrayparameter.pdb
+C:\prolang\handoutno4\C#\arrayparameter\obj\Debug\netcoreapp2.2\arrayparameter.csprojAssemblyReference.cache
+C:\prolang\handoutno4\C#\arrayparameter\obj\Debug\netcoreapp2.2\arrayparameter.csproj.CoreCompileInputs.cache
+C:\prolang\handoutno4\C#\arrayparameter\obj\Debug\netcoreapp2.2\arrayparameter.AssemblyInfoInputs.cache
+C:\prolang\handoutno4\C#\arrayparameter\obj\Debug\netcoreapp2.2\arrayparameter.AssemblyInfo.cs
+C:\prolang\handoutno4\C#\arrayparameter\obj\Debug\netcoreapp2.2\arrayparameter.dll
+C:\prolang\handoutno4\C#\arrayparameter\obj\Debug\netcoreapp2.2\arrayparameter.pdb

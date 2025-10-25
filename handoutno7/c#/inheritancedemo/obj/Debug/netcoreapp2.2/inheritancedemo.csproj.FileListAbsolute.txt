@@ -1,0 +1,11 @@
+C:\prolang\handoutno5\c#\inheritancedemo\bin\Debug\netcoreapp2.2\inheritancedemo.deps.json
+C:\prolang\handoutno5\c#\inheritancedemo\bin\Debug\netcoreapp2.2\inheritancedemo.runtimeconfig.json
+C:\prolang\handoutno5\c#\inheritancedemo\bin\Debug\netcoreapp2.2\inheritancedemo.runtimeconfig.dev.json
+C:\prolang\handoutno5\c#\inheritancedemo\bin\Debug\netcoreapp2.2\inheritancedemo.dll
+C:\prolang\handoutno5\c#\inheritancedemo\bin\Debug\netcoreapp2.2\inheritancedemo.pdb
+C:\prolang\handoutno5\c#\inheritancedemo\obj\Debug\netcoreapp2.2\inheritancedemo.csprojAssemblyReference.cache
+C:\prolang\handoutno5\c#\inheritancedemo\obj\Debug\netcoreapp2.2\inheritancedemo.csproj.CoreCompileInputs.cache
+C:\prolang\handoutno5\c#\inheritancedemo\obj\Debug\netcoreapp2.2\inheritancedemo.AssemblyInfoInputs.cache
+C:\prolang\handoutno5\c#\inheritancedemo\obj\Debug\netcoreapp2.2\inheritancedemo.AssemblyInfo.cs
+C:\prolang\handoutno5\c#\inheritancedemo\obj\Debug\netcoreapp2.2\inheritancedemo.dll
+C:\prolang\handoutno5\c#\inheritancedemo\obj\Debug\netcoreapp2.2\inheritancedemo.pdb

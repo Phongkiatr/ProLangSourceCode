@@ -1,0 +1,20 @@
+;; The first three lines of this file were inserted by DrRacket. They record metadata
+;; about the language level of this file in a form that our tools can easily process.
+#reader(lib "htdp-advanced-reader.ss" "lang")((modname equalsimp) (read-case-sensitive #t) (teachpacks ()) (htdp-settings #(#t constructor repeating-decimal #t #t none #f () #f)))
+(define (equalsimp lis1 lis2)
+  (cond
+    ((null? lis1) (null? lis2))
+    ((null? lis2) #F)
+    ((eq? (car lis1) (car lis2))
+	(equalsimp(cdr lis1)(cdr lis2)))
+    (else #F)
+))
+(define list1 '(a b c))
+(define list2 '(a b c))
+(define list3 '(a b d))
+(define list4 '((a b) (c d)))
+(define list5 '((a b) (c d)))
+(define list6 '())
+(define list7 '())
+(equalsimp list1 list2)
+(equalsimp list4 list5)

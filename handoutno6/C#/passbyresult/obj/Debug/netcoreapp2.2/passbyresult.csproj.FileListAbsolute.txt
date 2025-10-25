@@ -1,0 +1,11 @@
+C:\prolang\handoutno4\C#\passbyresult\bin\Debug\netcoreapp2.2\passbyresult.deps.json
+C:\prolang\handoutno4\C#\passbyresult\bin\Debug\netcoreapp2.2\passbyresult.runtimeconfig.json
+C:\prolang\handoutno4\C#\passbyresult\bin\Debug\netcoreapp2.2\passbyresult.runtimeconfig.dev.json
+C:\prolang\handoutno4\C#\passbyresult\bin\Debug\netcoreapp2.2\passbyresult.dll
+C:\prolang\handoutno4\C#\passbyresult\bin\Debug\netcoreapp2.2\passbyresult.pdb
+C:\prolang\handoutno4\C#\passbyresult\obj\Debug\netcoreapp2.2\passbyresult.csprojAssemblyReference.cache
+C:\prolang\handoutno4\C#\passbyresult\obj\Debug\netcoreapp2.2\passbyresult.csproj.CoreCompileInputs.cache
+C:\prolang\handoutno4\C#\passbyresult\obj\Debug\netcoreapp2.2\passbyresult.AssemblyInfoInputs.cache
+C:\prolang\handoutno4\C#\passbyresult\obj\Debug\netcoreapp2.2\passbyresult.AssemblyInfo.cs
+C:\prolang\handoutno4\C#\passbyresult\obj\Debug\netcoreapp2.2\passbyresult.dll
+C:\prolang\handoutno4\C#\passbyresult\obj\Debug\netcoreapp2.2\passbyresult.pdb

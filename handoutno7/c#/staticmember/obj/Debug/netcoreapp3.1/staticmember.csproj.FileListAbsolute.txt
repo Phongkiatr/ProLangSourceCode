@@ -1,0 +1,13 @@
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\2-2563\sourcecode\newhandout5\c#\staticmember\bin\Debug\netcoreapp3.1\staticmember.exe
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\2-2563\sourcecode\newhandout5\c#\staticmember\bin\Debug\netcoreapp3.1\staticmember.deps.json
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\2-2563\sourcecode\newhandout5\c#\staticmember\bin\Debug\netcoreapp3.1\staticmember.runtimeconfig.json
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\2-2563\sourcecode\newhandout5\c#\staticmember\bin\Debug\netcoreapp3.1\staticmember.runtimeconfig.dev.json
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\2-2563\sourcecode\newhandout5\c#\staticmember\bin\Debug\netcoreapp3.1\staticmember.dll
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\2-2563\sourcecode\newhandout5\c#\staticmember\bin\Debug\netcoreapp3.1\staticmember.pdb
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\2-2563\sourcecode\newhandout5\c#\staticmember\obj\Debug\netcoreapp3.1\staticmember.csprojAssemblyReference.cache
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\2-2563\sourcecode\newhandout5\c#\staticmember\obj\Debug\netcoreapp3.1\staticmember.csproj.CoreCompileInputs.cache
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\2-2563\sourcecode\newhandout5\c#\staticmember\obj\Debug\netcoreapp3.1\staticmember.AssemblyInfoInputs.cache
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\2-2563\sourcecode\newhandout5\c#\staticmember\obj\Debug\netcoreapp3.1\staticmember.AssemblyInfo.cs
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\2-2563\sourcecode\newhandout5\c#\staticmember\obj\Debug\netcoreapp3.1\staticmember.dll
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\2-2563\sourcecode\newhandout5\c#\staticmember\obj\Debug\netcoreapp3.1\staticmember.pdb
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\2-2563\sourcecode\newhandout5\c#\staticmember\obj\Debug\netcoreapp3.1\staticmember.genruntimeconfig.cache

@@ -1,0 +1,11 @@
+C:\prolang\handoutno5\c#\exceptionhandling\bin\Debug\netcoreapp2.2\exceptionhandling.deps.json
+C:\prolang\handoutno5\c#\exceptionhandling\bin\Debug\netcoreapp2.2\exceptionhandling.runtimeconfig.json
+C:\prolang\handoutno5\c#\exceptionhandling\bin\Debug\netcoreapp2.2\exceptionhandling.runtimeconfig.dev.json
+C:\prolang\handoutno5\c#\exceptionhandling\bin\Debug\netcoreapp2.2\exceptionhandling.dll
+C:\prolang\handoutno5\c#\exceptionhandling\bin\Debug\netcoreapp2.2\exceptionhandling.pdb
+C:\prolang\handoutno5\c#\exceptionhandling\obj\Debug\netcoreapp2.2\exceptionhandling.csprojAssemblyReference.cache
+C:\prolang\handoutno5\c#\exceptionhandling\obj\Debug\netcoreapp2.2\exceptionhandling.csproj.CoreCompileInputs.cache
+C:\prolang\handoutno5\c#\exceptionhandling\obj\Debug\netcoreapp2.2\exceptionhandling.AssemblyInfoInputs.cache
+C:\prolang\handoutno5\c#\exceptionhandling\obj\Debug\netcoreapp2.2\exceptionhandling.AssemblyInfo.cs
+C:\prolang\handoutno5\c#\exceptionhandling\obj\Debug\netcoreapp2.2\exceptionhandling.dll
+C:\prolang\handoutno5\c#\exceptionhandling\obj\Debug\netcoreapp2.2\exceptionhandling.pdb

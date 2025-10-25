@@ -1,0 +1,11 @@
+C:\prolang\handoutno3\C#\gotodemo\bin\Debug\netcoreapp2.2\gotodemo.deps.json
+C:\prolang\handoutno3\C#\gotodemo\bin\Debug\netcoreapp2.2\gotodemo.runtimeconfig.json
+C:\prolang\handoutno3\C#\gotodemo\bin\Debug\netcoreapp2.2\gotodemo.runtimeconfig.dev.json
+C:\prolang\handoutno3\C#\gotodemo\bin\Debug\netcoreapp2.2\gotodemo.dll
+C:\prolang\handoutno3\C#\gotodemo\bin\Debug\netcoreapp2.2\gotodemo.pdb
+C:\prolang\handoutno3\C#\gotodemo\obj\Debug\netcoreapp2.2\gotodemo.csprojAssemblyReference.cache
+C:\prolang\handoutno3\C#\gotodemo\obj\Debug\netcoreapp2.2\gotodemo.csproj.CoreCompileInputs.cache
+C:\prolang\handoutno3\C#\gotodemo\obj\Debug\netcoreapp2.2\gotodemo.AssemblyInfoInputs.cache
+C:\prolang\handoutno3\C#\gotodemo\obj\Debug\netcoreapp2.2\gotodemo.AssemblyInfo.cs
+C:\prolang\handoutno3\C#\gotodemo\obj\Debug\netcoreapp2.2\gotodemo.dll
+C:\prolang\handoutno3\C#\gotodemo\obj\Debug\netcoreapp2.2\gotodemo.pdb

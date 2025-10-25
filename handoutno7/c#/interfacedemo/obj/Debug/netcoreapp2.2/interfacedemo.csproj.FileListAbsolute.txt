@@ -1,0 +1,11 @@
+C:\prolang\handoutno5\c#\interfacedemo\bin\Debug\netcoreapp2.2\interfacedemo.deps.json
+C:\prolang\handoutno5\c#\interfacedemo\bin\Debug\netcoreapp2.2\interfacedemo.runtimeconfig.json
+C:\prolang\handoutno5\c#\interfacedemo\bin\Debug\netcoreapp2.2\interfacedemo.runtimeconfig.dev.json
+C:\prolang\handoutno5\c#\interfacedemo\bin\Debug\netcoreapp2.2\interfacedemo.dll
+C:\prolang\handoutno5\c#\interfacedemo\bin\Debug\netcoreapp2.2\interfacedemo.pdb
+C:\prolang\handoutno5\c#\interfacedemo\obj\Debug\netcoreapp2.2\interfacedemo.csprojAssemblyReference.cache
+C:\prolang\handoutno5\c#\interfacedemo\obj\Debug\netcoreapp2.2\interfacedemo.csproj.CoreCompileInputs.cache
+C:\prolang\handoutno5\c#\interfacedemo\obj\Debug\netcoreapp2.2\interfacedemo.AssemblyInfoInputs.cache
+C:\prolang\handoutno5\c#\interfacedemo\obj\Debug\netcoreapp2.2\interfacedemo.AssemblyInfo.cs
+C:\prolang\handoutno5\c#\interfacedemo\obj\Debug\netcoreapp2.2\interfacedemo.dll
+C:\prolang\handoutno5\c#\interfacedemo\obj\Debug\netcoreapp2.2\interfacedemo.pdb

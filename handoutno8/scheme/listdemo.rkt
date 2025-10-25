@@ -1,0 +1,10 @@
+#lang racket
+#(cons 'a '(b c))
+#(cons '(a b) '(c d))
+#(list 'a 'b 'c)
+#(list '(a b) 'c 'd)
+(define list1 '(a b c))
+(define list2 '(a  (b c)))
+(define list3 (cons 'a '(b c)))
+(define list4 '((a b) c d))
+(define list5 '(a (b c) d (e (f g))))

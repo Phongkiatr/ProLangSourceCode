@@ -1,0 +1,11 @@
+C:\prolang\handoutno5\c#\nestedclass\obj\Debug\netcoreapp2.2\nestedclass.csprojAssemblyReference.cache
+C:\prolang\handoutno5\c#\nestedclass\obj\Debug\netcoreapp2.2\nestedclass.csproj.CoreCompileInputs.cache
+C:\prolang\handoutno5\c#\nestedclass\obj\Debug\netcoreapp2.2\nestedclass.AssemblyInfoInputs.cache
+C:\prolang\handoutno5\c#\nestedclass\obj\Debug\netcoreapp2.2\nestedclass.AssemblyInfo.cs
+C:\prolang\handoutno5\c#\nestedclass\bin\Debug\netcoreapp2.2\nestedclass.deps.json
+C:\prolang\handoutno5\c#\nestedclass\bin\Debug\netcoreapp2.2\nestedclass.runtimeconfig.json
+C:\prolang\handoutno5\c#\nestedclass\bin\Debug\netcoreapp2.2\nestedclass.runtimeconfig.dev.json
+C:\prolang\handoutno5\c#\nestedclass\bin\Debug\netcoreapp2.2\nestedclass.dll
+C:\prolang\handoutno5\c#\nestedclass\bin\Debug\netcoreapp2.2\nestedclass.pdb
+C:\prolang\handoutno5\c#\nestedclass\obj\Debug\netcoreapp2.2\nestedclass.dll
+C:\prolang\handoutno5\c#\nestedclass\obj\Debug\netcoreapp2.2\nestedclass.pdb

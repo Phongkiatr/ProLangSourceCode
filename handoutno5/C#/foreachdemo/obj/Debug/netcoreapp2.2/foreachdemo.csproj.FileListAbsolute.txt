@@ -1,0 +1,11 @@
+C:\prolang\handoutno3\C#\foreachdemo\bin\Debug\netcoreapp2.2\foreachdemo.deps.json
+C:\prolang\handoutno3\C#\foreachdemo\bin\Debug\netcoreapp2.2\foreachdemo.runtimeconfig.json
+C:\prolang\handoutno3\C#\foreachdemo\bin\Debug\netcoreapp2.2\foreachdemo.runtimeconfig.dev.json
+C:\prolang\handoutno3\C#\foreachdemo\bin\Debug\netcoreapp2.2\foreachdemo.dll
+C:\prolang\handoutno3\C#\foreachdemo\bin\Debug\netcoreapp2.2\foreachdemo.pdb
+C:\prolang\handoutno3\C#\foreachdemo\obj\Debug\netcoreapp2.2\foreachdemo.csprojAssemblyReference.cache
+C:\prolang\handoutno3\C#\foreachdemo\obj\Debug\netcoreapp2.2\foreachdemo.csproj.CoreCompileInputs.cache
+C:\prolang\handoutno3\C#\foreachdemo\obj\Debug\netcoreapp2.2\foreachdemo.AssemblyInfoInputs.cache
+C:\prolang\handoutno3\C#\foreachdemo\obj\Debug\netcoreapp2.2\foreachdemo.AssemblyInfo.cs
+C:\prolang\handoutno3\C#\foreachdemo\obj\Debug\netcoreapp2.2\foreachdemo.dll
+C:\prolang\handoutno3\C#\foreachdemo\obj\Debug\netcoreapp2.2\foreachdemo.pdb

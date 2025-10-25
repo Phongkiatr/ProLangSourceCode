@@ -1,0 +1,13 @@
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\sourcecode\2-2561\handoutno6\C#\lambda\obj\Debug\netcoreapp3.1\lambda.csprojAssemblyReference.cache
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\sourcecode\2-2561\handoutno6\C#\lambda\obj\Debug\netcoreapp3.1\lambda.csproj.CoreCompileInputs.cache
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\sourcecode\2-2561\handoutno6\C#\lambda\obj\Debug\netcoreapp3.1\lambda.AssemblyInfoInputs.cache
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\sourcecode\2-2561\handoutno6\C#\lambda\obj\Debug\netcoreapp3.1\lambda.AssemblyInfo.cs
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\sourcecode\2-2561\handoutno6\C#\lambda\bin\Debug\netcoreapp3.1\lambda.exe
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\sourcecode\2-2561\handoutno6\C#\lambda\bin\Debug\netcoreapp3.1\lambda.deps.json
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\sourcecode\2-2561\handoutno6\C#\lambda\bin\Debug\netcoreapp3.1\lambda.runtimeconfig.json
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\sourcecode\2-2561\handoutno6\C#\lambda\bin\Debug\netcoreapp3.1\lambda.runtimeconfig.dev.json
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\sourcecode\2-2561\handoutno6\C#\lambda\bin\Debug\netcoreapp3.1\lambda.dll
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\sourcecode\2-2561\handoutno6\C#\lambda\bin\Debug\netcoreapp3.1\lambda.pdb
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\sourcecode\2-2561\handoutno6\C#\lambda\obj\Debug\netcoreapp3.1\lambda.dll
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\sourcecode\2-2561\handoutno6\C#\lambda\obj\Debug\netcoreapp3.1\lambda.pdb
+c:\Users\sarun\OneDrive\neworganize\saruncourse\proglang\sourcecode\2-2561\handoutno6\C#\lambda\obj\Debug\netcoreapp3.1\lambda.genruntimeconfig.cache

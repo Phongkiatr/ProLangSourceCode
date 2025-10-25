@@ -1,0 +1,11 @@
+C:\prolang\handoutno6\C#\lambda\bin\Debug\netcoreapp2.2\lambda.deps.json
+C:\prolang\handoutno6\C#\lambda\bin\Debug\netcoreapp2.2\lambda.runtimeconfig.json
+C:\prolang\handoutno6\C#\lambda\bin\Debug\netcoreapp2.2\lambda.runtimeconfig.dev.json
+C:\prolang\handoutno6\C#\lambda\bin\Debug\netcoreapp2.2\lambda.dll
+C:\prolang\handoutno6\C#\lambda\bin\Debug\netcoreapp2.2\lambda.pdb
+C:\prolang\handoutno6\C#\lambda\obj\Debug\netcoreapp2.2\lambda.csprojAssemblyReference.cache
+C:\prolang\handoutno6\C#\lambda\obj\Debug\netcoreapp2.2\lambda.csproj.CoreCompileInputs.cache
+C:\prolang\handoutno6\C#\lambda\obj\Debug\netcoreapp2.2\lambda.AssemblyInfoInputs.cache
+C:\prolang\handoutno6\C#\lambda\obj\Debug\netcoreapp2.2\lambda.AssemblyInfo.cs
+C:\prolang\handoutno6\C#\lambda\obj\Debug\netcoreapp2.2\lambda.dll
+C:\prolang\handoutno6\C#\lambda\obj\Debug\netcoreapp2.2\lambda.pdb

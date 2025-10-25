@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "7Tf5JQtr5MjUPczJY5RK4Wt8Ey/E4irSonahv8p0Y0nPivFAPZ0CQlvDsioCFKeikj36rIrbq9AZyI7Min1YKA==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ASUS\\OneDrive\\neworganize\\saruncourse\\proglang\\2-2565\\sourcecode\\handoutno4\\C#\\arrayparameter\\arrayparameter.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ASUS\\.nuget\\packages\\microsoft.netcore.app.ref\\3.1.0\\microsoft.netcore.app.ref.3.1.0.nupkg.sha512",
+    "C:\\Users\\ASUS\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\3.1.0\\microsoft.windowsdesktop.app.ref.3.1.0.nupkg.sha512",
+    "C:\\Users\\ASUS\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\3.1.10\\microsoft.aspnetcore.app.ref.3.1.10.nupkg.sha512",
+    "C:\\Users\\ASUS\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

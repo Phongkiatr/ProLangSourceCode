@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "xNzn4YM7pLrKXdno9mVo5/nQtnMoBieAuy9Cc4Cxq1RUP+8LpI//ZlMV2KtfcZsYKIMFUgMp51TAePpGjjr+1Q==",
+  "success": true,
+  "projectFilePath": "c:\\Users\\sarun\\OneDrive\\neworganize\\saruncourse\\proglang\\1-2566\\sourecode\\handoutno7\\c#\\userexception\\userexception.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sarun\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\3.1.10\\microsoft.aspnetcore.app.ref.3.1.10.nupkg.sha512",
+    "C:\\Users\\sarun\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

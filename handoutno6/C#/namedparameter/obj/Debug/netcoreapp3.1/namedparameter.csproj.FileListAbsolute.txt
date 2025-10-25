@@ -1,0 +1,14 @@
+d:\prolang\handoutno4\C#\namedparameter\bin\Debug\netcoreapp3.1\namedparameter.exe
+d:\prolang\handoutno4\C#\namedparameter\bin\Debug\netcoreapp3.1\namedparameter.deps.json
+d:\prolang\handoutno4\C#\namedparameter\bin\Debug\netcoreapp3.1\namedparameter.runtimeconfig.json
+d:\prolang\handoutno4\C#\namedparameter\bin\Debug\netcoreapp3.1\namedparameter.runtimeconfig.dev.json
+d:\prolang\handoutno4\C#\namedparameter\bin\Debug\netcoreapp3.1\namedparameter.dll
+d:\prolang\handoutno4\C#\namedparameter\bin\Debug\netcoreapp3.1\namedparameter.pdb
+d:\prolang\handoutno4\C#\namedparameter\obj\Debug\netcoreapp3.1\namedparameter.csproj.AssemblyReference.cache
+d:\prolang\handoutno4\C#\namedparameter\obj\Debug\netcoreapp3.1\namedparameter.GeneratedMSBuildEditorConfig.editorconfig
+d:\prolang\handoutno4\C#\namedparameter\obj\Debug\netcoreapp3.1\namedparameter.AssemblyInfoInputs.cache
+d:\prolang\handoutno4\C#\namedparameter\obj\Debug\netcoreapp3.1\namedparameter.AssemblyInfo.cs
+d:\prolang\handoutno4\C#\namedparameter\obj\Debug\netcoreapp3.1\namedparameter.csproj.CoreCompileInputs.cache
+d:\prolang\handoutno4\C#\namedparameter\obj\Debug\netcoreapp3.1\namedparameter.dll
+d:\prolang\handoutno4\C#\namedparameter\obj\Debug\netcoreapp3.1\namedparameter.pdb
+d:\prolang\handoutno4\C#\namedparameter\obj\Debug\netcoreapp3.1\namedparameter.genruntimeconfig.cache

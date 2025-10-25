@@ -1,0 +1,14 @@
+d:\prolang\handoutno4\C#\variableparameters\bin\Debug\netcoreapp3.1\variableparameters.exe
+d:\prolang\handoutno4\C#\variableparameters\bin\Debug\netcoreapp3.1\variableparameters.deps.json
+d:\prolang\handoutno4\C#\variableparameters\bin\Debug\netcoreapp3.1\variableparameters.runtimeconfig.json
+d:\prolang\handoutno4\C#\variableparameters\bin\Debug\netcoreapp3.1\variableparameters.runtimeconfig.dev.json
+d:\prolang\handoutno4\C#\variableparameters\bin\Debug\netcoreapp3.1\variableparameters.dll
+d:\prolang\handoutno4\C#\variableparameters\bin\Debug\netcoreapp3.1\variableparameters.pdb
+d:\prolang\handoutno4\C#\variableparameters\obj\Debug\netcoreapp3.1\variableparameters.csproj.AssemblyReference.cache
+d:\prolang\handoutno4\C#\variableparameters\obj\Debug\netcoreapp3.1\variableparameters.GeneratedMSBuildEditorConfig.editorconfig
+d:\prolang\handoutno4\C#\variableparameters\obj\Debug\netcoreapp3.1\variableparameters.AssemblyInfoInputs.cache
+d:\prolang\handoutno4\C#\variableparameters\obj\Debug\netcoreapp3.1\variableparameters.AssemblyInfo.cs
+d:\prolang\handoutno4\C#\variableparameters\obj\Debug\netcoreapp3.1\variableparameters.csproj.CoreCompileInputs.cache
+d:\prolang\handoutno4\C#\variableparameters\obj\Debug\netcoreapp3.1\variableparameters.dll
+d:\prolang\handoutno4\C#\variableparameters\obj\Debug\netcoreapp3.1\variableparameters.pdb
+d:\prolang\handoutno4\C#\variableparameters\obj\Debug\netcoreapp3.1\variableparameters.genruntimeconfig.cache

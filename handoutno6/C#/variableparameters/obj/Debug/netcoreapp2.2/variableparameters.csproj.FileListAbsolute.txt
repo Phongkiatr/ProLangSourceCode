@@ -1,0 +1,11 @@
+C:\prolang\handoutno4\C#\variableparameters\bin\Debug\netcoreapp2.2\variableparameters.deps.json
+C:\prolang\handoutno4\C#\variableparameters\bin\Debug\netcoreapp2.2\variableparameters.runtimeconfig.json
+C:\prolang\handoutno4\C#\variableparameters\bin\Debug\netcoreapp2.2\variableparameters.runtimeconfig.dev.json
+C:\prolang\handoutno4\C#\variableparameters\bin\Debug\netcoreapp2.2\variableparameters.dll
+C:\prolang\handoutno4\C#\variableparameters\bin\Debug\netcoreapp2.2\variableparameters.pdb
+C:\prolang\handoutno4\C#\variableparameters\obj\Debug\netcoreapp2.2\variableparameters.csprojAssemblyReference.cache
+C:\prolang\handoutno4\C#\variableparameters\obj\Debug\netcoreapp2.2\variableparameters.csproj.CoreCompileInputs.cache
+C:\prolang\handoutno4\C#\variableparameters\obj\Debug\netcoreapp2.2\variableparameters.AssemblyInfoInputs.cache
+C:\prolang\handoutno4\C#\variableparameters\obj\Debug\netcoreapp2.2\variableparameters.AssemblyInfo.cs
+C:\prolang\handoutno4\C#\variableparameters\obj\Debug\netcoreapp2.2\variableparameters.dll
+C:\prolang\handoutno4\C#\variableparameters\obj\Debug\netcoreapp2.2\variableparameters.pdb

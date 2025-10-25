@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v2.2",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v2.2": {
+      "SwitchDemo/1.0.0": {
+        "runtime": {
+          "SwitchDemo.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SwitchDemo/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

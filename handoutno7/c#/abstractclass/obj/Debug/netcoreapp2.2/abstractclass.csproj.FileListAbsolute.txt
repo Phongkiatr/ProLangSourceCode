@@ -1,0 +1,11 @@
+C:\prolang\handoutno5\c#\abstractclass\bin\Debug\netcoreapp2.2\abstractclass.deps.json
+C:\prolang\handoutno5\c#\abstractclass\bin\Debug\netcoreapp2.2\abstractclass.runtimeconfig.json
+C:\prolang\handoutno5\c#\abstractclass\bin\Debug\netcoreapp2.2\abstractclass.runtimeconfig.dev.json
+C:\prolang\handoutno5\c#\abstractclass\bin\Debug\netcoreapp2.2\abstractclass.dll
+C:\prolang\handoutno5\c#\abstractclass\bin\Debug\netcoreapp2.2\abstractclass.pdb
+C:\prolang\handoutno5\c#\abstractclass\obj\Debug\netcoreapp2.2\abstractclass.csprojAssemblyReference.cache
+C:\prolang\handoutno5\c#\abstractclass\obj\Debug\netcoreapp2.2\abstractclass.csproj.CoreCompileInputs.cache
+C:\prolang\handoutno5\c#\abstractclass\obj\Debug\netcoreapp2.2\abstractclass.AssemblyInfoInputs.cache
+C:\prolang\handoutno5\c#\abstractclass\obj\Debug\netcoreapp2.2\abstractclass.AssemblyInfo.cs
+C:\prolang\handoutno5\c#\abstractclass\obj\Debug\netcoreapp2.2\abstractclass.dll
+C:\prolang\handoutno5\c#\abstractclass\obj\Debug\netcoreapp2.2\abstractclass.pdb

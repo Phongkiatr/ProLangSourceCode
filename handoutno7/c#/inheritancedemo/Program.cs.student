@@ -1,0 +1,64 @@
+using System;
+namespace code
+{
+    class Circle
+    {
+        protected double radius;
+        public Circle(){
+            radius = 0;
+        }
+        public Circle(double aRadius){
+            radius = aRadius;
+        }
+        public void setRadius(double aRadius){
+            radius = aRadius;
+        }
+        public double getRadius(){
+            return radius;
+        }
+        public double getArea(){
+            return Math.PI*radius*radius;
+        }
+    }
+    class Sphere : Circle 
+    {
+        public Sphere():base(){}
+        
+        public Sphere(double aRadius):base(aRadius){}
+          
+        public double getArea(){
+            return 4*base.getArea();
+        }
+        public double getVolume(){
+            return (4.0/3.0)*Math.PI*base.radius*base.radius;
+        }
+    }
+    class PrintCircleShape
+    {
+        public static void printAreaInfo(string prompt, Circle aCircleShape){
+                string resultStr = prompt + aCircleShape.getRadius() + " is " +aCircleShape.getArea();
+                Console.WriteLine(resultStr);
+            }
+        public static void printVolumeInfo(Sphere aSphere){
+                string resultStr = "volume of the sphere with radius = " + aSphere.getRadius() + " is " +aSphere.getArea();
+                Console.WriteLine(resultStr);
+            }
+    }
+    class Program{
+        public static void Main(string[] args){
+            processShpere();
+            processCircle();
+        }
+        public static void processShpere(){
+            Sphere mySphere = new Sphere(4.0);
+            string prompt = "area of the sphere with radius = ";
+            PrintCircleShape.printAreaInfo(prompt, mySphere);
+            PrintCircleShape.printVolumeInfo(mySphere);
+        }
+        public static void processCircle(){
+            Circle myCircle = new Circle(4.0);
+            string prompt = "area of the circle with radius = ";
+            PrintCircleShape.printAreaInfo(prompt,myCircle);
+        }
+    }
+}

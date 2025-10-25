@@ -1,0 +1,15 @@
+C:\prolang\handoutno4\C#\basictemplatefunc\obj\Debug\net7.0\basictemplatefunc.csproj.AssemblyReference.cache
+C:\prolang\handoutno4\C#\basictemplatefunc\obj\Debug\net7.0\basictemplatefunc.GeneratedMSBuildEditorConfig.editorconfig
+C:\prolang\handoutno4\C#\basictemplatefunc\obj\Debug\net7.0\basictemplatefunc.AssemblyInfoInputs.cache
+C:\prolang\handoutno4\C#\basictemplatefunc\obj\Debug\net7.0\basictemplatefunc.AssemblyInfo.cs
+C:\prolang\handoutno4\C#\basictemplatefunc\obj\Debug\net7.0\basictemplatefunc.csproj.CoreCompileInputs.cache
+C:\prolang\handoutno4\C#\basictemplatefunc\bin\Debug\net7.0\basictemplatefunc.exe
+C:\prolang\handoutno4\C#\basictemplatefunc\bin\Debug\net7.0\basictemplatefunc.deps.json
+C:\prolang\handoutno4\C#\basictemplatefunc\bin\Debug\net7.0\basictemplatefunc.runtimeconfig.json
+C:\prolang\handoutno4\C#\basictemplatefunc\bin\Debug\net7.0\basictemplatefunc.dll
+C:\prolang\handoutno4\C#\basictemplatefunc\bin\Debug\net7.0\basictemplatefunc.pdb
+C:\prolang\handoutno4\C#\basictemplatefunc\obj\Debug\net7.0\basictemplatefunc.dll
+C:\prolang\handoutno4\C#\basictemplatefunc\obj\Debug\net7.0\refint\basictemplatefunc.dll
+C:\prolang\handoutno4\C#\basictemplatefunc\obj\Debug\net7.0\basictemplatefunc.pdb
+C:\prolang\handoutno4\C#\basictemplatefunc\obj\Debug\net7.0\basictemplatefunc.genruntimeconfig.cache
+C:\prolang\handoutno4\C#\basictemplatefunc\obj\Debug\net7.0\ref\basictemplatefunc.dll

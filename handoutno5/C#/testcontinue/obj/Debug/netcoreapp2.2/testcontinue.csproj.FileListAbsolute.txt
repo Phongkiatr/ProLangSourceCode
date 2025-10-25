@@ -1,0 +1,11 @@
+C:\prolang\handoutno3\C#\testcontinue\bin\Debug\netcoreapp2.2\testcontinue.deps.json
+C:\prolang\handoutno3\C#\testcontinue\bin\Debug\netcoreapp2.2\testcontinue.runtimeconfig.json
+C:\prolang\handoutno3\C#\testcontinue\bin\Debug\netcoreapp2.2\testcontinue.runtimeconfig.dev.json
+C:\prolang\handoutno3\C#\testcontinue\bin\Debug\netcoreapp2.2\testcontinue.dll
+C:\prolang\handoutno3\C#\testcontinue\bin\Debug\netcoreapp2.2\testcontinue.pdb
+C:\prolang\handoutno3\C#\testcontinue\obj\Debug\netcoreapp2.2\testcontinue.csprojAssemblyReference.cache
+C:\prolang\handoutno3\C#\testcontinue\obj\Debug\netcoreapp2.2\testcontinue.csproj.CoreCompileInputs.cache
+C:\prolang\handoutno3\C#\testcontinue\obj\Debug\netcoreapp2.2\testcontinue.AssemblyInfoInputs.cache
+C:\prolang\handoutno3\C#\testcontinue\obj\Debug\netcoreapp2.2\testcontinue.AssemblyInfo.cs
+C:\prolang\handoutno3\C#\testcontinue\obj\Debug\netcoreapp2.2\testcontinue.dll
+C:\prolang\handoutno3\C#\testcontinue\obj\Debug\netcoreapp2.2\testcontinue.pdb

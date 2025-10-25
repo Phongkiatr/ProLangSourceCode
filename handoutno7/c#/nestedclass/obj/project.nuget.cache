@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "uv8SdlMo9lcHCyVfryo77mVkCJ7jtR/xPyCrjb4BdvjxymVNet+WzTH2d0TiKSRpw3RyX3xsc2UxNlHc8F92Iw==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sarun\\OneDrive\\neworganize\\saruncourse\\proglang\\1-2566\\sourecode\\handoutno7\\c#\\nestedclass\\nestedclass.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sarun\\.nuget\\packages\\microsoft.netcore.app.ref\\3.1.0\\microsoft.netcore.app.ref.3.1.0.nupkg.sha512",
+    "C:\\Users\\sarun\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\3.1.0\\microsoft.windowsdesktop.app.ref.3.1.0.nupkg.sha512",
+    "C:\\Users\\sarun\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\3.1.10\\microsoft.aspnetcore.app.ref.3.1.10.nupkg.sha512",
+    "C:\\Users\\sarun\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}
